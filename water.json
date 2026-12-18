@@ -1,13 +1,9 @@
 {
   "tempC": 1.0,
-  "stampIso": "2026-12-17",
-  "stampDe": "17. Dezember 2026",
+  "stampIso": "2026-12-18",
+  "stampDe": "18. Dezember 2026",
   "trend7d": -1.0,
   "history": [
-    {
-      "date": "2026-12-03",
-      "tempC": 1.0
-    },
     {
       "date": "2026-12-04",
       "tempC": 1.0
@@ -58,6 +54,10 @@
     },
     {
       "date": "2026-12-17",
+      "tempC": 1.0
+    },
+    {
+      "date": "2026-12-18",
       "tempC": 1.0
     }
   ],
